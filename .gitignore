@@ -38,3 +38,6 @@ pom.xml
 
 ### Java
 src/test/
+
+# Ignore IDE output directory
+/out/
