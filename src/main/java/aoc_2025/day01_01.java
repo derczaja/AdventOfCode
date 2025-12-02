@@ -18,17 +18,15 @@ public static void main(String[] args) throws IOException {
            if(line.charAt(0) == 'L') {
                for (int i = 0; i < currentRotation; i++) {
                    lockerState = (lockerState - 1)%100;
-                   if (lockerState == 0) zeroCount++;
                }
            } else {
                for (int i = 0; i < currentRotation; i++) {
                    lockerState = (lockerState + 1)%100;
-                   if (lockerState == 0) zeroCount++;
                }
            }
 
-
+           if (lockerState == 0) zeroCount++;
        }
-   }
-    System.out.println(STR."The answer is: \{zeroCount}");
+    }
+    System.out.println("The answer is: " + zeroCount);  //1152
 }
