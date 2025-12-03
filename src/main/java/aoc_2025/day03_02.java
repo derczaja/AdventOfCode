@@ -1,6 +1,6 @@
 public static void main(String[] args) throws IOException {
 
-    String filePath = "/Users/derczaja/IdeaProjects/Projekte/AdventOfCode/src/main/resources/aoc_2025/input_3.txt";
+    String filePath = "C:/Users/q673974/IdeaProjects/AdventOfCode/src/main/resources/aoc_2025/input_3.txt";
     long totalJoltage = 0;
 
     try (BufferedReader reader = new BufferedReader(new FileReader(filePath))) {
