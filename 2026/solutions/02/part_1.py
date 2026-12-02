@@ -19,4 +19,4 @@ for char in input:
             arrayIndex = (arrayIndex + 1) % 6
         stepCounter += 1
     
-print('Lösung:', stepCounter, "Schritte")
+print('Lösung:', stepCounter, "Schritte")   #3960
