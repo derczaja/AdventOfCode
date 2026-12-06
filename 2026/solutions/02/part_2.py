@@ -1,6 +1,9 @@
+from pathlib import Path
+
+input_path = Path(__file__).parent / "../../inputs/input_2.txt"
 all_waypoints = ['r','o','y','g','b','v']
 
-with open("../../inputs/input_2.txt", "r") as file:
+with open(input_path, "r") as file:
    input = file.read()
 
 waypoints = {}
@@ -41,4 +44,4 @@ for char in input: #vielleicht eins zu wenig?
                 else:
                     desiredWaypointIndex = (desiredWaypointIndex - 1) % 6
             
-print("Lösung:", steps, "Schritte")
+print("Lösung:", steps, "Schritte") #6445

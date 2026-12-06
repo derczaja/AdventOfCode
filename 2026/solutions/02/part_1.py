@@ -1,8 +1,11 @@
+from pathlib import Path
+
+input_path = Path(__file__).parent / "../../inputs/input_2.txt"
 
 waypoints = ['r','o','y','g','b','v']
 input = ""
 
-with open("../../inputs/input_2.txt", "r") as file:
+with open(input_path, "r") as file:
     input = file.read()
 
 stepCounter = 0
