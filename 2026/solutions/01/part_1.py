@@ -1,6 +1,9 @@
 from collections import Counter
+from pathlib import Path
 
-with open("../inputs/input_day1_puzzle1and2.txt", "r", encoding="utf-8") as file:
+input_path = Path(__file__).parent / "../../inputs/input_1.txt"
+
+with open(input_path, "r", encoding="utf-8") as file:
     counts = {}
     top = []
     for line in file:
